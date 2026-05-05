@@ -4,7 +4,14 @@ A Multi-Season Drama Series
 ================================================================
 Genre: Psychological Drama / Romantic Thriller
 Format: 4 Seasons | 8 Episodes Each | ~45 minutes per episode
-Setting: Amsterdam, Netherlands & Lagos/Enugu, Nigeria | 2005–2022
+Setting: Amsterdam, Netherlands & Lagos / Warri, Delta State, Nigeria | 2005–2022
+
+NOTE ON TRIBAL IDENTITY:
+The husband — ADEWALE — is Yoruba, from Lagos State, South-West Nigeria.
+The wife — UFUOMA — is Delta Agbo (Urhobo/Itsekiri, Delta State), NOT Igbo.
+Their children carry a beautifully blended Yoruba-Delta identity. Names,
+food, language, proverbs, and customs in this script reflect BOTH cultures
+woven together — not one dominating the other.
 
 SERIES TAGLINE:
 "They took everything except what mattered most — each other."
@@ -13,29 +20,53 @@ SERIES TAGLINE:
 CHARACTER DOSSIERS
 ================================================================
 
-ADAEZE "ADA" OKONKWO (née Obi)
+UFUOMA "UFU" ODUOLA (née Ufuoma Ekiyor)
 Age: 25 at series start → 42 by Season 4
+Tribe: Delta Agbo — Urhobo/Itsekiri, Warri, Delta State
 Nationality: Nigerian-born, European resident (Netherlands)
 Occupation: ICU Nurse → Senior Charge Nurse
-Appearance: Dark brown skin, oval face, thick locs she eventually cuts
-short in Season 3 — a visual metaphor for the self she sacrifices.
-Psychology: Ada is a woman who processes grief through motion. She never
-stops — because stopping means feeling everything. She is the axis around
-which the entire family rotates, and the tragedy is that no one sees the
-cost of being the axis. She carries two worlds inside her and belongs
-fully to neither. Her deepest wound: she chose love over safety and no
-system will ever forgive her for it.
+Appearance: Deep brown skin, high cheekbones, full mouth. She wears
+her hair in a close-cropped TWA by Season 3 — not a fashion choice but
+a woman shedding weight. Her Delta Agbo accent surfaces only when she is
+very tired or very angry — two states that have become the same thing.
+Language: Fluent Urhobo, Itsekiri, pidgin, Dutch, English. She code-
+switches between worlds effortlessly and this is her superpower.
+Cultural Markers: She wraps in Delta's finest woven cloth — not ankara,
+not aso-oke, but the hand-loomed Urhobo wrapper her mother sent from
+Warri. She cooks banga soup and starch from memory. She says "my oga"
+when she means "my husband" and never stops. Her faith is Pentecostal,
+Delta-style — loud, sure, and completely unshaken by seventeen years of
+unanswered prayers on immigration.
+Psychology: Ufu is a woman who processes grief through motion. She never
+stops — because stopping means feeling everything. She carries two worlds
+inside her and belongs fully to neither. Her deepest wound: she chose
+love over safety and no system will ever forgive her for it. But she is
+Delta-born — the women of Delta State are forged in the riverine patience
+of people who have watched oil companies take everything and still woke
+up the next morning. She has that in her bones.
 Arc: From hopeful bride → exhausted mother → woman reclaiming her own name
 
 ----------------------------------------------------------------
 
-EMEKA OKONKWO
+ADEWALE "WALE" ODUOLA
 Age: 27 at series start → 44 by Season 4
+Tribe: Yoruba — Lagos State, South-West Nigeria
 Nationality: Nigerian
-Occupation: Former IT student in Europe → Import/Export Entrepreneur in Lagos
-Appearance: Tall, broad-shouldered. By Season 3 he has grey at his
-temples. His hands — once soft from typing — are rough from work.
-Psychology: Emeka suffers from what no one has a word for: the shame of
+Occupation: Former IT student in Europe → Import/Export Entrepreneur, Lagos
+Appearance: Lean and tall with a quiet authority — the kind of man who
+enters a room and waits for the room to come to him. By Season 3 he has
+grey at his temples. He wears buba and sokoto at home like his father
+did, even in exile. His hands — once soft from typing — are rough now
+from years of warehouses and cargo routes.
+Language: Yoruba is his heartbeat — he thinks in it, prays in it, dreams
+in it. He speaks English with the measured cadence of a man who learned
+to make every word count.
+Cultural Markers: He calls Ufuoma "iyawo mi" — my wife — even on the
+worst days. His mother's efo riro is the food of his childhood and he
+cannot replicate it no matter how hard he tries. He is a man shaped by
+Yoruba proverbs — he quotes them in crisis: "Bi ogun ba pẹ, a maa ń ṣẹgun"
+— if a battle lasts long enough, we will still conquer.
+Psychology: Wale suffers from what no one has a word for: the shame of
 being sent back. He didn't fail. The system failed him. But shame doesn't
 wait for facts. He overcompensates with ambition. His deepest wound: he
 watches his children grow up through a phone screen and feels like a ghost
@@ -45,65 +76,113 @@ between his pride and his presence
 
 ----------------------------------------------------------------
 
-CHIDI OKONKWO
+TIMI ODUOLA (First Son)
 Age: Born Season 1 finale → 17 by Season 4
 Born: Amsterdam, Netherlands
-Psychology: Chidi is the living embodiment of the family's contradiction.
-European passport. Nigerian face. No country fully claims him, so he
-claims nothing. He is brilliant — dangerously so — and uses his
-intelligence as a weapon against authority.
+Name meaning: "Timi" — Itsekiri/Delta name, meaning "one who belongs to
+royalty." His mother's Delta roots in his name. His father's Yoruba blood
+in his fire.
+Psychology: Timi is the living embodiment of the family's contradiction.
+European passport. Nigerian face — but WHICH Nigeria? He is half Yoruba,
+half Delta, fully Dutch, and wholly unclaimable by any one of them. He
+weaponizes his intelligence. He reads immigration law at fifteen. He is
+his mother's son in strategy and his father's son in stubbornness.
 Arc: Innocent infant → angry teenager → unexpected hero
 
 ----------------------------------------------------------------
 
-OBINNA "OBI" OKONKWO
+SEUN ODUOLA (Twin Boy)
 Age: Born Season 2 → 15 by Season 4
-Twin: Amara's twin brother
-Psychology: Where Chidi is fire, Obi is water. He draws obsessively —
-always faces. He has drawn his father's face from photographs 847 times.
-He has never actually touched his father.
+Born: Amsterdam, Netherlands
+Name meaning: "Seun" — Yoruba, short for Oluwaseun — "God has done well."
+His father named him on a phone call from Lagos, 5,000 miles away,
+crying.
+Psychology: Where Timi is fire, Seun is water. Quiet, watchful, spiritual
+in a way that surprises adults. He draws obsessively — always faces. He
+has drawn his father's face from photographs so many times he has the
+lines memorized. He speaks Yoruba haltingly and Urhobo in even smaller
+fragments — both languages arriving in him like radio signals from a
+country he has never lived in.
 Arc: Silent observer → the one who finally breaks the family open with truth
 
 ----------------------------------------------------------------
 
-AMARA OKONKWO
+ORE ODUOLA (Twin Girl)
 Age: Born Season 2 → 15 by Season 4
-Twin: Obi's twin sister
-Psychology: Amara is Ada's daughter in every way — but she weaponizes
-what Ada internalizes. Fierce, artistic, publicly angry. Her anger is
-public. Her grief is private.
+Born: Amsterdam, Netherlands
+Name meaning: "Ore" — Yoruba, meaning "grace" or "friend." But her full
+Delta name is Oreofeoluwa-Ejiro — her mother's Urhobo root "Ejiro"
+(meaning "praise") fused with Yoruba. She goes by Ore. Both worlds
+in four letters.
+Psychology: Ore is Ufuoma's daughter in every way — but she weaponizes
+what her mother internalizes. Fierce, artistic, publicly angry. She writes
+op-eds. She records everything. She confronts her Dutch teachers on
+pronunciation with the precision of a lawyer. Her anger is public.
+Her grief is private. She and Timi clash constantly. She would burn down
+the world for him.
 Arc: Fierce child → activist teenager → the one who exposes everything
 
 ----------------------------------------------------------------
 
-MAMA NGOZI OKONKWO
-Age: 58 at series start | Emeka's mother | Lagos, Nigeria
-Psychology: Not a villain — a woman shaped by Nigerian society's cruelty
-toward women whose husbands aren't home. Loves Ada but competes with her.
-Arc: Passive antagonist → humbled woman → the grandmother who becomes the bridge
+MAMA FOLAKE ODUOLA
+Age: 58 at series start | Wale's mother | Lagos, Nigeria
+Tribe: Yoruba
+Psychology: Mama Folake is not a villain — she is a Yoruba woman of a
+certain generation, shaped by the expectation that a man's home is where
+his wife and children are, and if it is otherwise, someone has failed.
+She loves Ufuoma — genuinely. But they are women from different worlds.
+Ufuoma's Delta directness unsettles Mama Folake's Yoruba preference for
+coded speech and layered meaning. Mama Folake says one thing and means
+three. Ufuoma hears only one. This is a recurring, specific, beautifully
+observed tension.
+Arc: Passive antagonist → humbled woman → the grandmother who becomes bridge
+
+----------------------------------------------------------------
+
+MAMA RHODA EKIYOR
+Age: 62 at series start | Ufuoma's mother | Warri, Delta State
+Tribe: Urhobo/Itsekiri
+Psychology: Mama Rhoda is the counterweight to Mama Folake — where the
+Yoruba mother is layered, Mama Rhoda is direct in the Delta way: she will
+say exactly what she thinks, season it with a proverb in Urhobo, and
+offer you banga soup immediately after. She supports her daughter
+ferociously. She distrusts the immigration system with the weathered
+clarity of a woman who grew up watching the Nigerian government fail
+Delta communities. She is the series' secret weapon — comic, devastating,
+and always right.
+Arc: Peripheral figure → essential truth-teller → the grandmother who
+refuses to let anyone give up
 
 ----------------------------------------------------------------
 
 FUNKE ADEOLA
-Emeka's childhood friend | Lagos
-Psychology: Has loved Emeka since secondary school. Tells herself she is
-simply "being there for him." She is not a villain. She is a woman doing
-what grief allows. That is exactly what makes her dangerous.
+Wale's childhood friend | Lagos
+Tribe: Yoruba
+Psychology: Funke has loved Wale since secondary school in Lagos and has
+never said it. She tells herself she is simply "being there for him."
+She is not a villain. She is a woman doing what grief allows. That is
+exactly what makes her dangerous. She and Ufuoma will eventually have
+the most honest conversation in the series — two Nigerian women, from
+different tribes, speaking a language that has no tribe: the language of
+loving the same man differently.
 Arc: Supportive friend → emotional line-crosser → forced reckoning
 
 ----------------------------------------------------------------
 
 BARRISTER SAMUEL ADEYEMI
 Nigerian-British immigration lawyer | Amsterdam
-Psychology: 22 years fighting immigration cases. Drinks too much, sleeps
-too little, still shows up. The series' moral compass.
+Tribe: Yoruba
+Psychology: Samuel is Yoruba, which means he and Wale share a mother
+tongue — and this is both a comfort and a complication. He has fought
+immigration cases for 22 years. He drinks too much and sleeps too little
+and still shows up. The series' moral compass.
 Arc: Burned-out professional → reinvigorated crusader
 
 ----------------------------------------------------------------
 
 OFFICER HANS BRECKER
 Dutch Immigration Enforcement | Amsterdam
-Psychology: The man who signed Emeka's deportation order. He followed the
+Psychology: The man who signed Wale's deportation order. He followed the
 law. He knows it. He also knows the law was wrong. A bureaucrat with a
 conscience he has been outrunning for 17 years.
 Arc: Silent antagonist → man seeking redemption → key witness
@@ -115,7 +194,7 @@ SEASON ONE: "THE VOWS"
 
 SEASON OVERVIEW:
 A young Nigerian couple, newly married in Amsterdam, are torn apart when
-immigration enforcement deports Emeka one month after their wedding. Ada
+immigration enforcement deports Wale one month after their wedding. Ufu
 is left alone in a foreign country with their marriage certificate and
 nothing else.
 Central Theme: "What do you owe a country that owes you nothing?"
@@ -150,7 +229,7 @@ cobblestones to faces. Color grade: warm gold with desaturated periphery.
 VOICEOVER — ADA (V.O.):
 "People ask me when I knew he was the one. I always say: it was raining.
 And he didn't run for cover. He just... laughed. Like rain was a gift.
-Like everything was a gift. That was Emeka. A man who could find grace in
+Like everything was a gift. That was Wale. A man who could find grace in
 a flood."
 
 "We married on a Tuesday. Do you know why? Because Tuesdays in Amsterdam
@@ -175,57 +254,58 @@ IMAGE PROMPT — EPISODE 1, SCENE 2:
 Interior: A modest Amsterdam apartment, warm and lived-in. Nigerian fabric
 (ankara) draped over a European IKEA sofa. A pot of jollof rice on the
 stove. Wedding photos pinned to a corkboard above a desk cluttered with
-immigration paperwork. Ada stands at the stove in a nursing scrub top and
-wrapper skirt. Emeka is at the desk, laptop open, surrounded by legal
+immigration paperwork. Ufu stands at the stove in a nursing scrub top and
+wrapper skirt. Wale is at the desk, laptop open, surrounded by legal
 documents. Warm amber lighting.
 
-SCENE 2 — INT. ADA AND EMEKA'S AMSTERDAM APARTMENT — EVENING:
+SCENE 2 — INT. UFU AND WALE'S AMSTERDAM APARTMENT — EVENING:
 
-EMEKA: (not looking up)
-Ada, come and look at this letter. They're saying my student visa
+WALE: (not looking up)
+Ufu, come and look at this letter. They're saying my student visa
 extension was denied because—
 
-ADA: (still stirring)
-Emeka, come and eat your food first. Letters don't expire. Rice does.
+UFU: (still stirring)
+Wale, come and eat your food first. Letters don't expire. Rice does.
 
-EMEKA: (standing, carrying the letter over)
+WALE: (standing, carrying the letter over)
 This one might. Look. They're saying there's a discrepancy between my
 enrollment dates and my residency application. My enrollment ended in
 June. My application was submitted in August.
 
-ADA: (taking the letter, reading quickly)
+UFU: (taking the letter, reading quickly)
 Two months. They're making a case out of two months?
 
-EMEKA:
+WALE:
 In immigration law, two days can end a life. You know this.
 
-ADA: (setting the letter down)
-We're married now, Emeka. They can't just—
+UFU: (setting the letter down)
+We're married now, Wale. They can't just—
 
-EMEKA: (quietly)
+WALE: (quietly)
 They can. Marriage doesn't automatically grant—
 
-ADA: (spinning around)
+UFU: (spinning around)
 Don't. Don't explain immigration law to me like I don't live it every day.
 I know what they can do. I'm choosing not to believe they'll do it to us.
 
-[BEAT. Emeka crosses the kitchen. Stands behind her. Wraps his arms
+[BEAT. Wale crosses the kitchen. Stands behind her. Wraps his arms
 around her from behind. They stand like that — two people holding each
-other over a pot of rice.]
+other over a pot of banga soup and starch — her mother's Delta recipe,
+the smell of Warri in an Amsterdam apartment.]
 
-EMEKA: (softly, into her hair)
+WALE: (softly, into her hair)
 I called Barrister Samuel today.
 
-ADA:
+UFU:
 And?
 
-EMEKA:
+WALE:
 He said... we should prepare for the worst while hoping for the best.
 
-ADA: (long pause)
+UFU: (long pause)
 What does "the worst" look like?
 
-[Emeka doesn't answer. Ada turns off the burner.]
+[Wale doesn't answer. Ufu turns off the burner.]
 
 CAMERA DIRECTION:
 INT. APARTMENT KITCHEN — NIGHT
@@ -244,26 +324,26 @@ Around them: other immigrants, other stories, other fears.
 SCENE 3 — INT. DUTCH IMMIGRATION OFFICE — DAY:
 
 IMMIGRATION OFFICER (HANS BRECKER): (reviewing documents without looking up)
-Mr. Okonkwo. Your student visa lapsed August 14th. Your marriage was
+Mr. Oduola. Your student visa lapsed August 14th. Your marriage was
 registered September 2nd. Your spousal residency application was filed
 September 5th.
 
-EMEKA:
+WALE:
 Yes, sir. We filed within—
 
 HANS:
-The problem is the gap, Mr. Okonkwo. August 14th to September 2nd.
+The problem is the gap, Mr. Oduola. August 14th to September 2nd.
 Eighteen days. During those eighteen days, you were technically in the
 country without legal status.
 
-ADA: (controlled, precise)
+UFU: (controlled, precise)
 We were engaged during that period. The paperwork—
 
 HANS: (finally looking up)
-Mrs. Okonkwo, I understand. But the law doesn't recognize intent.
+Mrs. Oduola, I understand. But the law doesn't recognize intent.
 It recognizes dates.
 
-ADA:
+UFU:
 We're married. We have documentation. We—
 
 HANS: (quietly — not cruel, just trapped)
@@ -275,8 +355,8 @@ immigrant. Guilt on one side. Dignity on the other.]
 
 CAMERA DIRECTION:
 INT. IMMIGRATION OFFICE — DAY
-Shot through the glass partition. Camera placed BEHIND Hans — Ada and
-Emeka visible through scratched, slightly foggy glass. The glass is visual
+Shot through the glass partition. Camera placed BEHIND Hans — Ufu and
+Wale visible through scratched, slightly foggy glass. The glass is visual
 grammar: the barrier between citizen and subject.
 
 ----------------------------------------------------------------
@@ -288,28 +368,30 @@ I've seen this before. The eighteen-day gap is what they'll use. But
 here's the thing — the law has a provision for good faith applicants.
 You weren't hiding. You weren't overstaying willfully.
 
-EMEKA:
+WALE:
 So we have a case?
 
 BARRISTER SAMUEL:
 You have an argument. There's a difference. Arguments require time.
 Immigration courts don't move fast. And in the meantime...
 
-ADA:
+UFU:
 In the meantime what?
 
-BARRISTER SAMUEL: (looking at Emeka directly)
+BARRISTER SAMUEL: (looking at Wale directly — and there is a specific
+weight here: two Yoruba men, one who got through, one who didn't, both
+knowing that luck and papers are the only difference)
 In the meantime, they may issue an enforcement notice. A removal order.
 
-[Silence. Ada grips Emeka's hand.]
+[Silence. Ufu grips Wale's hand.]
 
-EMEKA:
+WALE:
 How long do we have?
 
 BARRISTER SAMUEL:
 If the supervisor agrees with Brecker's assessment? Two weeks. Maybe three.
 
-ADA: (voice fracturing)
+UFU: (voice fracturing)
 We've been married thirty-one days.
 
 BARRISTER SAMUEL: (quietly)
@@ -325,56 +407,56 @@ flight than I spent being a wife in the same country as my husband."
 ----------------------------------------------------------------
 
 IMAGE PROMPT — EPISODE 1, SCENE 5 — THE DEPORTATION:
-Exterior: Amsterdam Schiphol Airport, early morning. Grey dawn light. Ada
+Exterior: Amsterdam Schiphol Airport, early morning. Grey dawn light. Ufu
 stands on the wrong side of a security barrier, her hand pressed flat
 against the glass. On the other side: EMEKA, flanked by two immigration
 enforcement officers. His luggage is two bags. He is dressed in the same
-navy suit from the wedding. He won't cry in front of them. Ada's face is
+navy suit from the wedding. He won't cry in front of them. Ufu's face is
 destroyed. The glass between them mirrors the immigration office scene.
 
 SCENE 5 — EXT./INT. AMSTERDAM SCHIPHOL AIRPORT — DAWN:
 
-EMEKA: (pressing his hand against the glass, matching hers)
-Look at me. Ada. Look at me.
+WALE: (pressing his hand against the glass, matching hers)
+Look at me. Ufu. Look at me.
 
-ADA: (barely holding together)
+UFU: (barely holding together)
 I'm looking.
 
-EMEKA:
+WALE:
 This is not the end of us. Do you hear me? This is not—
 
 ENFORCEMENT OFFICER:
-Mr. Okonkwo. We need to move.
+Mr. Oduola. We need to move.
 
-EMEKA: (ignoring them, holding her gaze)
-I will come back. Or you will come to me. But we will be together.
-I promise you. On our wedding vows, I promise you—
+WALE: (ignoring them, holding her gaze)
+Iyawo mi. My wife. I will come back. Or you will come to me. But we
+will be together. I promise you. On our wedding vows, I promise you—
 
-ADA: (through tears)
-Emeka—
+UFU: (through tears)
+Wale—
 
-EMEKA:
+WALE:
 Say it back to me. Say: "We will be together."
 
-ADA: (through tears)
+UFU: (through tears)
 We will be together.
 
-EMEKA:
+WALE:
 Again.
 
-ADA:
+UFU:
 We will be together.
 
-[The officer takes Emeka's arm. He doesn't resist. He walks. But he turns
+[The officer takes Wale's arm. He doesn't resist. He walks. But he turns
 back once — just once — to look at her. She still has her hand on the
 glass. He holds that image in his eyes as he disappears.]
 
 CAMERA DIRECTION:
 INT. SCHIPHOL AIRPORT DEPARTURE SECURITY — DAWN
-Split composition. Ada on LEFT of frame, Emeka on RIGHT. The glass
-partition runs vertically through the exact center. When Emeka is walked
-away, the camera STAYS with Ada. Extreme close-up on her hand against the
-glass. Hold on Ada's face for 8 full seconds of silence after he disappears.
+Split composition. Ufu on LEFT of frame, Wale on RIGHT. The glass
+partition runs vertically through the exact center. When Wale is walked
+away, the camera STAYS with Ufu. Extreme close-up on her hand against the
+glass. Hold on Ufu's face for 8 full seconds of silence after he disappears.
 
 VOICEOVER — ADA (V.O.):
 "There is a specific kind of grief that has no name in any language I
@@ -404,82 +486,83 @@ changes shape when it can only exist through a phone screen.
 
 IMAGE PROMPT — EPISODE 2, SCENE 1:
 Split-screen composition (the series' signature visual language for phone
-calls): LEFT SIDE — Ada in her Amsterdam apartment, night, dim light,
+calls): LEFT SIDE — Ufu in her Amsterdam apartment, night, dim light,
 nursing scrubs still on, sitting on the floor with her back against the
-bed. RIGHT SIDE — Emeka in Lagos, Nigeria, afternoon light, sitting
+bed. RIGHT SIDE — Wale in Lagos, Nigeria, afternoon light, sitting
 outside his mother's compound on a plastic chair, surrounded by Lagos
 street life. Two worlds. One conversation.
 
 SCENE 1 — SPLIT SCREEN: AMSTERDAM / LAGOS — 6 MONTHS AFTER DEPORTATION:
 
-EMEKA: (trying to sound light)
-So Mama cooked egusi today. You know how she makes it — too much palm
-oil, not enough crayfish—
+WALE: (trying to sound light)
+So Mama cooked efo riro today. You know how she makes it — the tatashe
+she adds, the amount of locust beans — Ufu, I've been eating it every
+single day. My body is rejecting it.
 
-ADA: (smiling despite herself)
-You've been complaining about her egusi for six months.
+UFU: (smiling despite herself)
+Your mother's efo riro is excellent and you know it.
 
-EMEKA:
-Because for six months I've been eating it. Ada, my body is rejecting it.
-I think I've developed an egusi allergy.
+WALE:
+Not when it's the only thing you've eaten for six months, iyawo mi.
+I'm dreaming of your mother's banga soup. I'm dreaming of Delta starch.
 
-ADA: (laughing quietly)
-Emeka.
+UFU: (laughing quietly)
+I'll tell Mama Rhoda. She'll be very pleased.
 
-EMEKA:
+WALE:
 How was your shift?
 
-ADA: (shift in tone)
+UFU: (shift in tone)
 We lost a patient today. The family was in the corridor. The wife... she
 kept saying his name. Over and over. Like if she said it enough times—
 
-EMEKA: (quietly)
-Ada.
+WALE: (quietly)
+Ufu.
 
-ADA:
+UFU:
 I'm fine. I'm fine.
 
-EMEKA:
+WALE:
 You're not.
 
-ADA:
+UFU:
 I said I'm fine.
 
 [Pause. The silence that long-distance couples know.]
 
-EMEKA:
+WALE:
 I went to the embassy again today.
 
-ADA:
+UFU:
 And?
 
-EMEKA:
+WALE:
 They said the appeal... it could take eighteen more months.
 
-ADA: (very quietly)
+UFU: (very quietly)
 Eighteen months.
 
-EMEKA:
+WALE:
 I know.
 
-ADA:
-Emeka, I'm lonely. I need you to know that. I'm not saying it so you feel
+UFU:
+Wale, I'm lonely. I need you to know that. I'm not saying it so you feel
 guilty. I'm saying it because you're my husband and you deserve to know
 the truth of how I'm living.
 
-EMEKA: (voice fractures)
+WALE: (voice fractures)
 I know, baby. I know. I'm lonely too. But we—
 
-ADA:
+UFU:
 What if I come to you? Just for a few weeks. I have leave in two months—
 
-EMEKA: (immediately)
-Yes. Come. Ada, please. Come.
+WALE: (immediately)
+Yes. Come. Ufu, please. Come.
 
 CAMERA DIRECTION:
 Maintain split-screen throughout. Amsterdam = cool blue-grey. Lagos = warm
 amber-orange. As emotional intimacy deepens, the split-screen gap NARROWS.
-When Ada says "I'm lonely," the split disappears for 3 seconds — one
+When Ufu says "I'm lonely," the split disappears for 3 seconds — one
 unified frame — before snapping back.
 
 ----------------------------------------------------------------
@@ -487,47 +570,54 @@ unified frame — before snapping back.
 SCENE 2 — EXT. EMEKA'S MOTHER'S COMPOUND — LAGOS — AFTERNOON:
 [FUNKE INTRODUCTION]
 
-Funke sets a plate of food in front of Emeka. He barely notices.
+Funke sets a plate of Mama Folake's efo riro in front of Wale.
+He barely notices.
 
 FUNKE:
 You were on the phone for two hours again.
 
-EMEKA: (picking up food)
-Ada. We talk every night.
+WALE: (picking up food)
+Ufu. We talk every night.
 
 FUNKE:
 I know.
 [beat]
 How is she?
 
-EMEKA:
+WALE:
 Lonely. Working too hard. Missing me.
 
 FUNKE: (quiet, careful)
 And you?
 
-EMEKA:
+WALE:
 The same.
 
 FUNKE:
 You know... I just think you deserve — both of you deserve — to not be
 suffering like this. It's not right.
 
-EMEKA: (looking at her)
+WALE: (looking at her)
 What do you mean?
 
 FUNKE: (quickly)
 I mean the system. The whole thing. It's wrong. You're married.
 You should be together.
 
-EMEKA: (returning to his food)
+WALE: (returning to his food)
 She's coming. Two months.
 
 FUNKE: [something shifts in her face — just briefly]
 Oh. Good. That's good.
 
+[NOTE FOR DIRECTOR: Funke and Wale's friendship has the familiar ease of
+two Yoruba people from the same Lagos neighbourhood — shared language,
+shared references, shared childhood. This is what makes her dangerous.
+It is not romance. It is homecoming. And homecoming, when a man is exiled,
+can become something he cannot name until it is too late.]
+
 CAMERA DIRECTION:
-When Emeka says "She's coming," cut to tight close-up on Funke's face —
+When Wale says "She's coming," cut to tight close-up on Funke's face —
 a micro-expression, half a second, before she composes herself.
 
 VOICEOVER — ADA (V.O.):
@@ -542,14 +632,14 @@ Exterior: Murtala Muhammed Airport arrivals hall, Lagos, 2 AM. EMEKA
 pushes through a crowd of waiting people. Then: ADA appears through the
 arrivals door, pulling a single wheelie suitcase. Their eyes meet across
 thirty feet of chaotic airport humanity. The world keeps moving. They
-don't. Then Emeka runs. And she drops the suitcase and runs. When they
+don't. Then Wale runs. And she drops the suitcase and runs. When they
 collide — it is the most human thing this series will ever show. Not
 graceful. Desperate. Clutching. Real.
 
 CAMERA DIRECTION:
 INT. LAGOS AIRPORT ARRIVALS — NIGHT
-Begin wide: capture the full chaos. When Ada appears: FREEZE FRAME for
-one second on Emeka's face. Then slow-motion as he runs. Real-time when
+Begin wide: capture the full chaos. When Ufu appears: FREEZE FRAME for
+one second on Wale's face. Then slow-motion as he runs. Real-time when
 they embrace. Camera circles them slowly — the world turning around two
 people standing completely still.
 
@@ -600,7 +690,7 @@ ADA:
 It's three times the amount—
 
 EMEKA:
-Ada. Trust the process.
+Ufu. Trust the process.
 
 [She takes his arm, makes him look at her.]
 
@@ -646,7 +736,7 @@ EMEKA: (almost smiling)
 You've hated it for three years.
 
 ADA: (turning back)
-Emeka. What if something good comes out of these three weeks?
+Wale. What if something good comes out of these three weeks?
 
 EMEKA: (confused)
 Like what?
@@ -695,7 +785,7 @@ ADA:
 I'll call.
 
 EMEKA:
-Ada.
+Ufu.
 
 ADA: (turning back)
 Don't say goodbye. We don't say goodbye.
@@ -727,19 +817,19 @@ EPISODE 4: "FIRST RING"
 ================================================================
 
 IMAGE PROMPT — EPISODE 4, SCENE 1 — THE PHONE CALL:
-Split-screen. LEFT: Ada on the bathroom floor of her Amsterdam apartment,
+Split-screen. LEFT: Ufu on the bathroom floor of her Amsterdam apartment,
 a positive pregnancy test in her hand. She is crying and laughing — that
 specific expression humans make when joy and terror arrive together.
-RIGHT: Emeka in Lagos, mid-morning, at his desk. The moment he understands
+RIGHT: Wale in Lagos, mid-morning, at his desk. The moment he understands
 what she's saying — a man who has lost so much, being given something back.
 
 SCENE 1 — SPLIT SCREEN: ADA'S BATHROOM / EMEKA'S OFFICE:
 
 ADA: (voice barely working)
-Emeka. Are you sitting down?
+Wale. Are you sitting down?
 
 EMEKA:
-Ada? What happened? Are you okay—
+Ufu? What happened? Are you okay—
 
 ADA:
 I'm okay. I'm okay. Just. Are you sitting?
@@ -756,16 +846,16 @@ EMEKA: (quietly)
 What?
 
 ADA:
-The test. I've taken three. Emeka, they all say—
+The test. I've taken three. Wale, they all say—
 
 EMEKA: (voice breaking open)
-Ada.
+Ufu.
 
 ADA:
 I know.
 
 EMEKA:
-Ada.
+Ufu.
 
 ADA:
 I know, baby.
@@ -783,7 +873,7 @@ ADA:
 Are you happy?
 
 EMEKA: (direct, immediate)
-Are you asking me if I'm happy that my wife is carrying our child? Ada,
+Are you asking me if I'm happy that my wife is carrying our child? Ufu,
 I am so far beyond happy that I don't have a word for it. I don't think
 there is a word.
 
@@ -814,7 +904,7 @@ EMEKA: (quietly)
 Then I make the promise to you. And I'll fight the immigration system after.
 
 CAMERA DIRECTION:
-When Ada says "I'm pregnant" — FLASH WHITE — one frame of pure white,
+When Ufu says "I'm pregnant" — FLASH WHITE — one frame of pure white,
 as if the emotional impact has overexposed the frame. This is the series'
 signature emotional flash — used only four times in the entire series.
 
@@ -823,19 +913,19 @@ signature emotional flash — used only four times in the entire series.
 CHIDI'S BIRTH — 8 MONTHS LATER:
 
 IMAGE PROMPT — EPISODE 4, SCENE 4:
-Interior: Amsterdam hospital room, night. Ada holds a newborn. The chair
+Interior: Amsterdam hospital room, night. Ufu holds a newborn. The chair
 beside the bed is EMPTY. On the tray table: her phone propped up — the
-VIDEO CALL screen shows Emeka's face, watching his son being born from
+VIDEO CALL screen shows Wale's face, watching his son being born from
 5,000 miles away. The empty chair and the phone screen together form the
 central image of the series. Love present. Body absent.
 
 SCENE — INT. AMSTERDAM HOSPITAL MATERNITY WARD — NIGHT:
 
 ADA: (to the phone)
-He's here, Emeka. He's here.
+He's here, Wale. He's here.
 
 EMEKA: (on screen — he has been crying)
-I can see him. Ada, I can see him. He's—
+I can see him. Ufu, I can see him. He's—
 
 ADA:
 He has your forehead.
@@ -847,17 +937,17 @@ ADA:
 He does. This stubborn, wide—
 
 EMEKA:
-Ada, please. I'm trying not to—
+Ufu, please. I'm trying not to—
 
 ADA: (softly)
 It's okay to cry.
 
 EMEKA: (composing himself, looking at the screen)
-Chidi. Your name is Chidi Okonkwo. And your father — your father is going
+Timi. Your name is Timi Oduola. And your father — your father is going
 to hold you. Maybe not today. Maybe not tomorrow. But soon. I promise you,
 my son. Soon.
 
-[The baby makes a small sound. Emeka laughs — broken, full-throated.]
+[The baby makes a small sound. Wale laughs — broken, full-throated.]
 
 EMEKA:
 He heard me.
@@ -866,7 +956,7 @@ ADA: (smiling)
 He heard you.
 
 VOICEOVER — ADA (V.O.):
-"Chidi Okonkwo. Born 3:47 AM. Amsterdam. Eight pounds, two ounces.
+"Timi Oduola. Born 3:47 AM. Amsterdam. Eight pounds, two ounces.
 A perfect, furious, beautiful boy who entered the world yelling — and
 has not stopped since."
 
@@ -883,8 +973,8 @@ SEASON TWO: "HOMECOMING"
 ================================================================
 
 SEASON OVERVIEW:
-Ada arrives in Nigeria with baby Chidi — the family is physically together
-for the first time. Emeka's mother. Funke's presence. The twins. The joy
+Ufu arrives in Nigeria with baby Timi — the family is physically together
+for the first time. Wale's mother. Funke's presence. The twins. The joy
 of new life colliding with the question: how do you raise three children
 in a country that isn't yours, for a husband who can't follow you home?
 Central Theme: "Where is home when home is a person?"
@@ -895,19 +985,19 @@ EPISODE 1: "RETURN"
 
 SCENE 1 — EXT. EMEKA'S APARTMENT, LAGOS — MIDDAY:
 
-[No dialogue for 45 seconds. Emeka approaches Ada and baby Chidi slowly.
+[No dialogue for 45 seconds. Wale approaches Ufu and baby Timi slowly.
 Like approaching something sacred. He reaches out. Touches the baby's
-cheek with one finger. Chidi grabs his finger — the grip of a four-month-
+cheek with one finger. Timi grabs his finger — the grip of a four-month-
 old, reflexive, total.]
 
-[Emeka exhales. A sound like a man being unburdened.]
+[Wale exhales. A sound like a man being unburdened.]
 
 EMEKA: (barely audible)
-Hello, Chidi.
+Hello, Timi.
 
 [The baby stares at him with the absolute, unafraid gaze of the very young.]
 
-EMEKA: (to Ada, not looking away from the baby)
+EMEKA: (to Ufu, not looking away from the baby)
 He's real.
 
 ADA: (quietly)
@@ -917,26 +1007,26 @@ EMEKA:
 I kept thinking — on the phone, on the screen — I kept thinking it wasn't—
 
 ADA:
-He's real, Emeka. He's yours. Take him.
+He's real, Wale. He's yours. Take him.
 
-[Emeka takes the baby. Holds him against his chest. His eyes close.]
+[Wale takes the baby. Holds him against his chest. His eyes close.]
 
 CAMERA DIRECTION:
 The 45 seconds of silence: unbroken single take. No score. Lagos ambient
-sound only — traffic, generators, street vendors. When Chidi grabs
-Emeka's finger: FLASH WHITE — second use of the series' emotional flash.
+sound only — traffic, generators, street vendors. When Timi grabs
+Wale's finger: FLASH WHITE — second use of the series' emotional flash.
 
 ----------------------------------------------------------------
 
 MAMA NGOZI SCENE — INT. ENUGU SITTING ROOM:
 
 MAMA NGOZI: (to the baby, in Igbo)
-Nna m. My father returned in this child. He has the Okonkwo nose.
-(to Ada)
+Nna m. My father returned in this child. He has the Oduola nose.
+(to Ufu)
 You see the nose? That is from our side.
 
 ADA: (pleasantly)
-He has the forehead from Emeka too.
+He has the forehead from Wale too.
 
 MAMA NGOZI:
 Mmm. Yes. But the nose.
@@ -977,10 +1067,10 @@ who cannot stay with his wife—
 
 ADA: (firm but composed)
 Mama. With respect. The people in your church have not fought an
-immigration appeal. They don't know our situation. And Emeka is the most
+immigration appeal. They don't know our situation. And Wale is the most
 present husband he can be, given circumstances neither of us chose.
 
-[Mama Ngozi looks at her for a long moment. Then she nods — slowly,
+[Mama Folake looks at her for a long moment. Then she nods — slowly,
 approvingly.]
 
 MAMA NGOZI: (back to the baby)
@@ -1018,7 +1108,7 @@ ADA:
 You need to sit down.
 
 EMEKA:
-Ada, you said that last time—
+Ufu, you said that last time—
 
 ADA:
 And I was right last time. Sit down.
@@ -1038,7 +1128,7 @@ EMEKA: (standing up)
 Ada—
 
 ADA:
-Two heartbeats, Emeka. She showed me two heartbeats.
+Two heartbeats, Wale. She showed me two heartbeats.
 
 [Silence. Then:]
 
@@ -1046,7 +1136,7 @@ EMEKA: (sitting back down very slowly)
 Two.
 
 ADA:
-Two. A boy and a girl, she thinks. It's early but — two. Emeka, there
+Two. A boy and a girl, she thinks. It's early but — two. Wale, there
 are two.
 
 EMEKA: (very quietly)
@@ -1057,7 +1147,7 @@ I'm — I don't know what I am. I'm grateful. I'm terrified. I'm going to
 need a bigger apartment and I have three children coming and you're still—
 
 EMEKA: (firmly)
-I'm here. I'm here, Ada.
+I'm here. I'm here, Ufu.
 
 ADA:
 You're not here.
@@ -1067,10 +1157,10 @@ I know. But I'm not going anywhere. That's the only here I can give you
 right now.
 
 CAMERA DIRECTION:
-When Ada says "two heartbeats" — FLASH WHITE. Third use.
+When Ufu says "two heartbeats" — FLASH WHITE. Third use.
 
 VOICEOVER — ADA (V.O.):
-"Obinna and Amara Okonkwo. Born in Amsterdam, Netherlands. Eight months
+"Seun and Ore Oduola. Born in Amsterdam, Netherlands. Eight months
 later. My husband watched through a phone screen again. The chair beside
 my hospital bed was empty again."
 
@@ -1088,7 +1178,7 @@ SEASON THREE: "THE CHILDREN"
 ================================================================
 
 SEASON OVERVIEW:
-The children are now growing up. Chidi is 7-13. The twins are 5-11.
+The children are now growing up. Timi is 7-13. The twins are 5-11.
 This season is narrated partly from the children's point of view — what
 it means to grow up with a father who exists only on a screen.
 Central Theme: "What does a father's absence teach a son about what a
@@ -1125,7 +1215,7 @@ CHIDI: (small voice)
 I wrote that Papa talks to me every night.
 
 ADA: (stopping walking, crouching to his level)
-Chidi. Look at me.
+Timi. Look at me.
 
 [He looks at her.]
 
@@ -1151,33 +1241,33 @@ CHIDI: (small smile)
 Yes, Mama.
 
 CAMERA DIRECTION:
-When Ada crouches, the camera DROPS to child's eye level. We see Amsterdam
-from Chidi's height for the rest of the scene.
+When Ufu crouches, the camera DROPS to child's eye level. We see Amsterdam
+from Timi's height for the rest of the scene.
 
 ----------------------------------------------------------------
 
 VIDEO CALL SCENE — INT. AMSTERDAM APARTMENT — 2015:
 
-[Emeka telling a story about a business mishap.]
+[Wale telling a story about a business mishap.]
 
 EMEKA: (on screen)
 So the container arrives at the port, yes? And the customs officer opens
 it, and instead of electrical components — instead of my goods, there is
 a container full of women's wigs.
 
-[Twins erupt. Ada covers her mouth.]
+[Twins erupt. Ufu covers her mouth.]
 
 AMARA:
 Papa! WIGS?
 
 EMEKA:
-Twelve hundred wigs, Amara. Every color. Red, blue, the ones with
+Twelve hundred wigs, Ore. Every color. Red, blue, the ones with
 curls—
 
 OBI: (quiet, precise)
 Did you get your money back?
 
-EMEKA: (smiling at Obi)
+EMEKA: (smiling at Seun)
 Eventually, yes. After three months and a lawsuit.
 
 OBI:
@@ -1190,7 +1280,7 @@ OBI: (filing this away)
 Good. You should always have a lawyer.
 
 AMARA:
-Obi, you're so boring—
+Seun, you're so boring—
 
 OBI:
 I'm realistic—
@@ -1203,29 +1293,29 @@ Papa.
 CHIDI:
 When is the next hearing?
 
-EMEKA: (looking at Ada for a fraction)
+EMEKA: (looking at Ufu for a fraction)
 Barrister Samuel says—
 
 CHIDI:
 I know what Barrister Samuel says. I read the emails.
 
 ADA: (sharp)
-Chidi.
+Timi.
 
-CHIDI: (to Emeka)
+CHIDI: (to Wale)
 I read them, Papa. I found them in Mama's draft folder. The new appeal
 was rejected.
 
 [Silence.]
 
 EMEKA: (carefully)
-Chidi. That is grown-up business.
+Timi. That is grown-up business.
 
 CHIDI:
 I'm ten. I live in it. That makes it my business too.
 
 CAMERA DIRECTION:
-When Chidi speaks his final line, the camera stays on his face for 6 full
+When Timi speaks his final line, the camera stays on his face for 6 full
 seconds. A ten-year-old carrying adult grief.
 
 ----------------------------------------------------------------
@@ -1247,7 +1337,7 @@ destroying my family was worth eighteen days.
 
 [beat]
 
-My brother Chidi — he was born here. Obi and I were born here. We hold
+My brother Timi — he was born here. Seun and I were born here. We hold
 Dutch residency through our mother. But our father — our father, who calls
 us every night, who has not missed a birthday, who has watched us grow up
 through a phone screen — he is not allowed to be here.
@@ -1276,9 +1366,9 @@ SEASON FOUR: "17 YEARS"
 ================================================================
 
 SEASON OVERVIEW:
-The children are teenagers. Chidi is 17, the twins are 15. The marriage
+The children are teenagers. Timi is 17, the twins are 15. The marriage
 has survived seventeen years of separation. Barrister Samuel is making
-his final play. Chidi has taken matters into his own hands. Hans Brecker
+his final play. Timi has taken matters into his own hands. Hans Brecker
 appears with something no one expected: an apology. And a file.
 Central Theme: "After seventeen years, who do you become when the fight
 finally ends?"
@@ -1296,7 +1386,7 @@ law printouts. He is not just reading. He is planning.
 SCENE 1 — INT. AMSTERDAM APARTMENT — EVENING — 2022:
 
 EMEKA: (on screen)
-Chidi, I got the university offer letter—
+Timi, I got the university offer letter—
 
 CHIDI:
 I'm not going.
@@ -1334,19 +1424,19 @@ I drew Papa's face eight hundred and forty-seven times. I counted.
 OBI:
 I want to draw him from life. Not from photographs. Just once.
 
-[Emeka, on the screen, presses his hand to his mouth.]
+[Wale, on the screen, presses his hand to his mouth.]
 
-ADA: (to the screen, to Emeka, just between them)
+ADA: (to the screen, to Wale, just between them)
 You see what we made?
 
 EMEKA: (nodding, barely holding it)
 I see.
 
 CAMERA DIRECTION:
-This scene is shot in one unbroken four-minute take. Camera begins on Ada.
-Slowly drifts to each face as they speak. By the time we reach Obi's line,
+This scene is shot in one unbroken four-minute take. Camera begins on Ufu.
+Slowly drifts to each face as they speak. By the time we reach Seun's line,
 the camera has completed one full slow orbit of the room and is back on
-Ada. She is in profile, watching her children, watching her husband on
+Ufu. She is in profile, watching her children, watching her husband on
 the screen. She is the planet. They all orbit her.
 
 ----------------------------------------------------------------
@@ -1355,7 +1445,7 @@ THE BRECKER REVELATION — SEASON 4, EPISODE 3:
 
 IMAGE PROMPT:
 Interior: An Amsterdam café. ADA sits across from HANS BRECKER, now 68,
-retired, in a sweater. On the table: a thick manila folder. Ada stares at
+retired, in a sweater. On the table: a thick manila folder. Ufu stares at
 it. Hans stares at the table. Two people never met but bound by one
 decision made seventeen years ago.
 
@@ -1381,10 +1471,10 @@ is the original internal file. The one I wasn't supposed to keep. The one
 that shows the decision was rushed. That there were three red flags
 suggesting extension eligibility that were never properly reviewed.
 
-[Ada opens the folder. Reads. Her face goes very still.]
+[Ufu opens the folder. Reads. Her face goes very still.]
 
 HANS:
-Mrs. Okonkwo. I followed the law. But the law was wrongly applied. And I
+Mrs. Oduola. I followed the law. But the law was wrongly applied. And I
 knew it within six months. And I said nothing for seventeen years, and I—
 
 ADA: (looking up)
@@ -1504,7 +1594,7 @@ ADA: [not speaking. Just watching the door.]
 
 [BARRISTER SAMUEL leans in slightly.]
 
-BARRISTER SAMUEL: (low, to Ada only)
+BARRISTER SAMUEL: (low, to Ufu only)
 Seventeen years.
 
 ADA: (not taking her eyes off the door)
@@ -1517,7 +1607,7 @@ ADA: (the quietest smile)
 Samuel.
 
 BARRISTER SAMUEL:
-Ada.
+Ufu.
 
 ADA:
 Thank you.
@@ -1530,30 +1620,30 @@ Thank you.
 He walks out and immediately scans the crowd with the practiced urgency
 of a man who has waited for this moment for seventeen years.]
 
-[He finds Ada's face first.]
+[He finds Ufu's face first.]
 
 [Then he sees them — all three. Children. His children, in person,
 for the first time in—]
 
 [He has to stop. The crowd moves around him. He can't move.]
 
-[Obi is the first to go. He walks — not runs — directly to his father.
+[Seun is the first to go. He walks — not runs — directly to his father.
 Stops in front of him. Looks up.]
 
 OBI: (simply)
 Hi, Papa.
 
-[Emeka drops to his knees on the arrivals hall floor. He takes Obi's
+[Wale drops to his knees on the arrivals hall floor. He takes Seun's
 face in his hands.]
 
 EMEKA: (barely sound)
 Hi.
 
-[Then Amara runs. Chidi walks fast behind her. They collide with him —
+[Then Ore runs. Timi walks fast behind her. They collide with him —
 all three children and their father on the floor of Schiphol Airport,
 a tangle of arms, sobs, relief.]
 
-[Ada walks to them. Slowly. She kneels at the edge of this pile. Emeka
+[Ufu walks to them. Slowly. She kneels at the edge of this pile. Wale
 reaches for her hand through the chaos of his children.]
 
 [He finds it.]
@@ -1563,7 +1653,7 @@ reaches for her hand through the chaos of his children.]
 CAMERA DIRECTION — SERIES FINALE CLIMAX:
 INT. SCHIPHOL AIRPORT ARRIVALS — DAY
 Begin EXACTLY as the Season 1 airport scene — same lens, same wide shot.
-When Emeka appears: hold on him scanning the crowd. When he sees his
+When Wale appears: hold on him scanning the crowd. When he sees his
 children: FREEZE FRAME for 3 seconds. Then FLASH WHITE — the fourth and
 final use of the series' emotional flash.
 
@@ -1594,8 +1684,8 @@ picked up on the first ring."
 "The first ring."
 
 FINAL IMAGE — SERIES CLOSING FRAME:
-The Okonkwo family at a dinner table. A real dinner table. In Amsterdam.
-Evening light. All five of them. The chair beside Ada is no longer empty.
+The Oduola family at a dinner table. A real dinner table. In Amsterdam.
+Evening light. All five of them. The chair beside Ufu is no longer empty.
 Food on the table. Everyone talking at once.
 
 The camera pulls back slowly through the apartment window. The family
@@ -1617,8 +1707,8 @@ SERIES PRODUCTION NOTES
 
 Primary Shooting Locations:
 - Amsterdam (streets, hospital, airport, school)
-- Lagos (compound, Emeka's office, airport)
-- Enugu (Mama Ngozi's home)
+- Lagos (compound, Wale's office, airport)
+- Enugu (Mama Folake's home)
 
 Signature Camera Elements:
 - Handheld intimate scenes
@@ -1639,10 +1729,10 @@ Score:
 - NO score during the three major goodbyes — ambient city sound only
 
 The Four Flash Whites (emotional peaks):
-1. Chidi's birth — Season 1
-2. Obi grabs Emeka's finger — Season 2
+1. Timi's birth — Season 1
+2. Seun grabs Wale's finger — Season 2
 3. Twins announcement — Season 2
-4. Emeka sees his children at Schiphol — Season 4 finale
+4. Wale sees his children at Schiphol — Season 4 finale
 
 The Empty Chair:
 Appears in every birth scene. Shown FILLED for the first time in
